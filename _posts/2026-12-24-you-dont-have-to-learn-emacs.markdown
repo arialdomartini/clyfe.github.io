@@ -292,7 +292,7 @@ I want to rename the symbol under cursor with `F2` and format the buffer with `M
       "C-," 'customize)
 ```
 
-You generally get the picture. Start with [my config](https://github.com/clyfe/dot-doom2) and every time your eyes twitch change it a bit to fit your muscle memory. That, or learn the default Emacs keybindings. For me, wether I'm in Emacs, a browser, or whatever IDE, I want my keybindings to be similar, and I want them based on whatever mucle memory I already got.
+You generally get the picture. Start with [my config](https://github.com/clyfe/dot-doom2) and every time your eyes twitch change it a bit to fit your muscle memory. That, or learn the default Emacs keybindings. For me, wether I'm in Emacs, a browser, or whatever IDE, I want my keybindings to be similar, and I want them based on whatever muscle memory I already got.
 
 Is your default editor as configurable as Emacs?
 
