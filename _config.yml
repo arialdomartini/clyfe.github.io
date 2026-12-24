@@ -16,7 +16,7 @@ timezone:
 
 title: Clyfe # the main title
 
-tagline: A blog about programming # it will display as the subtitle
+tagline: A blog about programming. Most emacs posts assume use of Doom Emacs. # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Mostly Emacs
