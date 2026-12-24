@@ -1,5 +1,5 @@
 ---
-title:  "Treemacs ergonomics improvements"
+title:  "Treemacs ergonomic improvements"
 description: Making Treemacs in Emacs behave a bit more like VSCodium's Explorer.
 date:   2026-12-24 11:00:00 +0200
 categories: emacs

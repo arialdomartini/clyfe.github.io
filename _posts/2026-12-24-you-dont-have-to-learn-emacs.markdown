@@ -13,7 +13,7 @@ Here are just enough [Doom Emacs keybindings](https://gist.github.com/hlissner/7
 
 ## CUA mode
 
-Start by enabling CUA mode. In CUA mode C-\<return\> is used for rectangele selection, but I want it for other purposes, so I move it onto `C-x r`. Also by default Emacs, unlike most other editors, deselects the region after a copy, so we configure that as well.
+Start by enabling CUA mode. In CUA mode C-\<return\> is used for rectangle selection, but I want it for other purposes, so I move it onto `C-x r`. Also by default Emacs, unlike most other editors, deselects the region after a copy, so we configure that as well.
 
 ```elisp
 (setopt cua-rectangle-mark-key (kbd "C-x r")) ; free C-<return> for other purposeses
