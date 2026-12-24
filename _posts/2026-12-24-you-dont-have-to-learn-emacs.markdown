@@ -27,7 +27,7 @@ Now we can copy, cut and paste with `C-c`, `C-x` and `C-v` respectively.
 
 ### Escape
 
-In Emacs, by default, the `Escape` key is used as an [alternative to Meta](https://emacsredux.com/blog/2025/03/03/the-role-of-the-escape-key-in-emacs/) (`Alt`), for old keyboards that don't have it, but all moderrn keyboards have a `Meta` key, I want it to have the role of [C-g](https://www.gnu.org/software/emacs/manual/html_node/emacs/Quitting.html), so we'll map it as follows:
+In Emacs, by default, the `Escape` key is used as an [alternative to Meta](https://emacsredux.com/blog/2025/03/03/the-role-of-the-escape-key-in-emacs/) (`Alt`), for old keyboards that don't have it, but all moderrn keyboards have a `Meta` key. I want it to have the role of [C-g](https://www.gnu.org/software/emacs/manual/html_node/emacs/Quitting.html), so we'll map it as follows:
 
 ```elisp
 (map! [escape] 'doom/escape)
