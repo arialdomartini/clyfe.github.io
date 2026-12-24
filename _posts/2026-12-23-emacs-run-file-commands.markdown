@@ -16,7 +16,7 @@ sudo apt update
 sudo apt install python3
 ```
 
-We are going to define a function that makes use of the `compile` [1] [2] function to launch a python interpreter and display the results in `comint-mode`:
+We are going to define a function that makes use of the `compile` [1] [2] function to launch a python interpreter and display the results in `comint-mode` (you can put this in your [Emacs init file](https://www.gnu.org/software/emacs/manual/html_node/emacs/Init-File.html)):
 
 ```elisp
 (defun clyfe/run-python-file ()
