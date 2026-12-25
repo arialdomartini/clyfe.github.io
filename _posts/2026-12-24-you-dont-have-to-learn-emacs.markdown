@@ -132,7 +132,7 @@ By default in Emacs to open a file one types `C-x C-f`, and to save it `C-x C-s`
 
 #### Reopen closed file
 
-I sometimes close a buffer with C-w but then I change my mind and want to reopen it with C-S-t (Ctrl + Shift + t). For that I have the following:
+I sometimes close a buffer with `C-w` but then I change my mind and want to reopen it with `C-S-t` (Ctrl + Shift + t). For that I have the following:
 
 ```elisp
 ;; https://emacs.stackexchange.com/questions/3330/how-to-reopen-just-killed-buffer-like-c-s-t-in-firefox-browser
@@ -158,7 +158,7 @@ I sometimes close a buffer with C-w but then I change my mind and want to reopen
 
 ### Find
 
-Since I use the Ctrl + arrow keys for semantic movement, I repourpouse C-f to search the buffer and C-S-f to search the project.
+Since I use the Ctrl + arrow keys for semantic movement, I repourpouse `C-f` to search the buffer and `C-S-f` to search the project.
 
 ```elisp
 (map! "C-f" '+default/search-buffer
@@ -167,7 +167,7 @@ Since I use the Ctrl + arrow keys for semantic movement, I repourpouse C-f to se
 
 ### Replace
 
-Similarly C-h is used for find and replace in current buffer and C-S-h is used for find and replace in current project. Note that C-h is an important key prefix in Emacs, to bring up varius help items like C-h k (`helpful-key`). I use F1 instead like F1 k.
+Similarly `C-h` is used for find and replace in current buffer and `C-S-h` is used for find and replace in current project. Note that `C-h` is an important key prefix in Emacs, to bring up varius help items like `C-h k` (`helpful-key`). I use `F1` instead like `F1 k`.
 
 ```elisp
 (map! "C-h" 'anzu-query-replace
