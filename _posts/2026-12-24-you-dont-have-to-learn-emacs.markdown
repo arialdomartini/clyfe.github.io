@@ -5,7 +5,7 @@ date:   2026-12-24 10:00:00 +0200
 categories: emacs
 tags: emacs
 ---
-Most people that want to use Emacs start by learning it's keybindings. Emacs keybindings predate [IBM's Common User Access (CUA)](https://en.wikipedia.org/wiki/IBM_Common_User_Access) and for a beginner seem rather alien. Instead of learning Emacs's default keybindings an alternative is to configure it with the keybindings you already have in your muscle memory. People have been [doing it](https://old.reddit.com/r/emacs/comments/lly7po/do_you_use_emacs_lisp_as_a_general_purpose/gnvzisy/) since at least the 90's. You will find there are a surprisingly small number of bindigs that need to be configured. Generally I want bindings similar to those in [VSCodium](https://vscodium.com/).
+Most people that want to use Emacs start by learning its keybindings. Emacs keybindings predate [IBM's Common User Access (CUA)](https://en.wikipedia.org/wiki/IBM_Common_User_Access) and for a beginner seem rather alien. Instead of learning Emacs's default keybindings an alternative is to configure it with the keybindings you already have in your muscle memory. People have been [doing it](https://old.reddit.com/r/emacs/comments/lly7po/do_you_use_emacs_lisp_as_a_general_purpose/gnvzisy/) since at least the 90's. You will find there are a surprisingly small number of bindigs that need to be configured. Generally I want bindings similar to those in [VSCodium](https://vscodium.com/).
 
 My config is based on [Doom Emacs](https://doomemacs.org/) as a starter configuration, but I'm not using it with [Evil](https://evil.readthedocs.io/en/latest/overview.html) nor with default Emacs keybindings, but with my own very custom ones that expand on [CUA mode](https://www.gnu.org/software/emacs/manual/html_node/emacs/CUA-Bindings.html), based on a variety of editors I used before like [Notepad++](https://notepad-plus-plus.org/), [NetBeans](https://netbeans.apache.org), [VSCodium](https://vscodium.com) and others.
 
@@ -107,7 +107,7 @@ Emacs completes a word historically in a number of ways by `M-/` (`dabbrev-expan
 
 ### Undo/Redo
 
-Emacs [has it's own undo/redo system](https://www.gnu.org/software/emacs/manual/html_node/emacs/Undo.html) that while powerful, works rather [differently](https://stackoverflow.com/questions/3527142/how-do-you-redo-changes-after-undo-with-emacs) than what I'm used to, and is bound to `C-_`. I want a normal undo back, so I use the following bindings:
+Emacs [has its own undo/redo system](https://www.gnu.org/software/emacs/manual/html_node/emacs/Undo.html) that while powerful, works rather [differently](https://stackoverflow.com/questions/3527142/how-do-you-redo-changes-after-undo-with-emacs) than what I'm used to, and is bound to `C-_`. I want a normal undo back, so I use the following bindings:
 
 ```elisp
 (map! "C-z" 'undo-fu-only-undo
