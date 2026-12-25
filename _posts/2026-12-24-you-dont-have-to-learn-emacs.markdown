@@ -107,7 +107,7 @@ Emacs completes a word historically in a number of ways by `M-/` (`dabbrev-expan
 
 ### Undo/Redo
 
-Emacs [has it's own undo/redo system](https://www.gnu.org/software/emacs/manual/html_node/emacs/Undo.html) that while powerful, works rather [differently](https://stackoverflow.com/questions/3527142/how-do-you-redo-changes-after-undo-with-emacs) than what I'm used to, and is bound to `C-_`. I want a normal undo back, so I use the following bindings:
+Emacs [has its own undo/redo system](https://www.gnu.org/software/emacs/manual/html_node/emacs/Undo.html) that while powerful, works rather [differently](https://stackoverflow.com/questions/3527142/how-do-you-redo-changes-after-undo-with-emacs) than what I'm used to, and is bound to `C-_`. I want a normal undo back, so I use the following bindings:
 
 ```elisp
 (map! "C-z" 'undo-fu-only-undo
